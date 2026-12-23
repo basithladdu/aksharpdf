@@ -32,7 +32,8 @@
     "test:rtl": "node --test test/rtl.test.mjs",
     "test:languages": "node --test test/languages.test.mjs test/breaks.test.mjs",
     "size": "node tools/size.mjs",
-    "demo": "node tools/before-after.mjs"
+    "demo": "node tools/before-after.mjs",
+    "page": "node tools/demo.mjs"
   },
   "dependencies": {
     "bidi-js": "1.1.0",

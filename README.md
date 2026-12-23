@@ -7,6 +7,9 @@ aksharpdf fixes this inside your existing jsPDF code. It shapes the text with
 [HarfBuzz](https://github.com/harfbuzz/harfbuzzjs) before drawing it. The text stays real text, so people can
 select, copy and search it. It covers all 22 scheduled Indian languages and about 30 others.
 
+**[Try it with your own words](https://basithladdu.github.io/aksharpdf/)**. The page makes one PDF with plain jsPDF and one with
+aksharpdf, side by side, as you type.
+
 I made it because I was turning Telugu pages into images to get them into a PDF.
 
 ![The same words before and after](docs/before-after.png)
@@ -145,7 +148,8 @@ npm run test:table   # one part: unit, types, render, table, extract, browser, r
 The tests also need `pdftotext` on the PATH (or `PDFTOTEXT`), Python with `pymupdf`, `pypdfium2`,
 `pillow` and `fonttools`, and Chrome (or `CHROME`; that one test is skipped without it). They compare
 the drawing with MuPDF's own text layout, check that plain `doc.text` fails the same comparison, and
-read the text back with MuPDF, PDFium, pdf.js and pdftotext. `npm run demo` redraws the picture above.
+read the text back with MuPDF, PDFium, pdf.js and pdftotext. `npm run demo` redraws the first picture above, and
+`npm run page` builds the live page into `demo/dist`.
 
 ## Licences
 

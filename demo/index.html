@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>aksharpdf live test</title>
+<meta name="description" content="Type in Hindi, Telugu, Urdu or another language and compare the PDF from plain jsPDF with the one from aksharpdf.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23b3123c'/><text x='16' y='24' font-size='22' text-anchor='middle' fill='white'>अ</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sun:#ffb81c;--ink:#231015;--red:#b3123c;--paper:#fffdf8;--green:#0c6b45}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sun);color:var(--ink);font:500 17px/1.5 "Baloo 2","Nirmala UI",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1{font-size:clamp(34px,5.4vw,60px);line-height:1.02;font-weight:800;margin:0 0 8px;max-width:26ch}
+h2{font-size:clamp(27px,3.4vw,38px);line-height:1.1;font-weight:800;margin:0 0 14px}
+p{margin:0 0 12px;max-width:72ch}a{color:inherit;text-underline-offset:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
+button,.btn{font:inherit;font-weight:700;min-height:44px;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:8px;padding:4px 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button:hover,.btn:hover{background:#fff6}button[aria-pressed=true],.dark{background:var(--ink)!important;color:var(--sun)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+textarea{display:block;width:100%;height:62px;resize:vertical;border:2px solid var(--ink);border-radius:8px;background:var(--paper);color:var(--ink);padding:10px 14px;font-size:22px;line-height:1.6}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:14px}
+.side h2{font-size:24px;margin:0 0 8px}
+.paper{filter:drop-shadow(0 8px 0 #23101533)}
+.paper>div{background:var(--paper);clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),95% 100%,90% calc(100% - 12px),85% 100%,80% calc(100% - 12px),75% 100%,70% calc(100% - 12px),65% 100%,60% calc(100% - 12px),55% 100%,50% calc(100% - 12px),45% 100%,40% calc(100% - 12px),35% 100%,30% calc(100% - 12px),25% 100%,20% calc(100% - 12px),15% 100%,10% calc(100% - 12px),5% 100%,0 calc(100% - 12px))}
+canvas{display:block;width:100%;aspect-ratio:420/200}
+dl{margin:18px 0 12px}dt{font-size:15px}dd{margin:0;font-size:19px;line-height:1.7;overflow-wrap:anywhere;min-height:32px}
+.bad dd{color:#8f0d2f}.good dd{color:#084d31}
+#msg{min-height:26px;margin:10px 0 0;font-weight:700}
+.red{background:var(--red);color:#fff}.red pre{background:#7d0a28}
+pre{overflow-x:auto;margin:0 0 14px;padding:16px;border-radius:8px;font:15px/1.6 Consolas,Menlo,monospace}
+.cols{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(20px,5vw,64px)}
+.red button,.red .btn{border-color:#fff;color:#fff}.row{display:flex;flex-wrap:wrap;gap:10px}
+ul{margin:0;padding-left:20px}li{margin-bottom:8px}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<section class="band"><div class="in">
+<h1>Type in your language. See what jsPDF does to it.</h1>
+<p>Both papers are real PDFs, made in your browser as you type. Same words, same font.</p>
+<div class="chips" id="chips"></div>
+<label for="text">Your words</label>
+<textarea id="text" spellcheck="false" dir="auto"></textarea>
+<p id="msg" role="status">Loading the PDF engine…</p>
+<div class="two">
+<article class="side bad"><h2>Plain jsPDF</h2><div class="paper"><div><canvas id="plain" aria-label="PDF made with plain jsPDF"></canvas></div></div>
+<dl><dt>Text you get when you copy it</dt><dd id="plainText" dir="auto"></dd></dl><button id="plainSave">Download this PDF</button></article>
+<article class="side good"><h2>With aksharpdf</h2><div class="paper"><div><canvas id="ours" aria-label="PDF made with aksharpdf"></canvas></div></div>
+<dl><dt>Text you get when you copy it</dt><dd id="oursText" dir="auto"></dd></dl><button id="oursSave">Download this PDF</button></article>
+</div></div></section>
+<section class="band red"><div class="in cols">
+<div><h2>Add it to your jsPDF code</h2>
+<pre id="code">npm install jspdf github:basithladdu/aksharpdf
+
+import { jsPDF } from "jspdf";
+import { addShapedFont, drawShapedText } from "aksharpdf";
+
+const doc = new jsPDF();
+addShapedFont(doc, "Hindi", "normal", fontBytes);
+doc.setFont("Hindi", "normal");
+drawShapedText(doc, "हिन्दी विद्यार्थी", 20, 30);
+doc.save("form.pdf");</pre>
+<div class="row"><button id="copy">Copy the code</button><a class="btn" href="https://github.com/basithladdu/aksharpdf">Open it on GitHub</a></div></div>
+<div><h2>Before you use it</h2><ul>
+<li>No native speaker has checked most languages. <a href="https://github.com/basithladdu/aksharpdf/issues/new">Tell me if a word looks wrong.</a></li>
+<li>Copying a line that mixes Urdu with English or numbers can change the word order.</li>
+<li>jsPDF already draws plain Arabic well. You may not need this for it.</li>
+<li>It adds about 206 kB with gzip. Fonts are extra.</li></ul></div>
+</div></section>
+</main>
+<script type="module" src="bundle.js"></script>
+</body>
+</html>
