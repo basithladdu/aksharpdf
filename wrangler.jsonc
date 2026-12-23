@@ -1,0 +1,6 @@
+{
+  // The live test page: static files only, no Worker code.
+  "name": "aksharpdf",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./demo/dist" }
+}

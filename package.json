@@ -33,7 +33,8 @@
     "test:languages": "node --test test/languages.test.mjs test/breaks.test.mjs",
     "size": "node tools/size.mjs",
     "demo": "node tools/before-after.mjs",
-    "page": "node tools/demo.mjs"
+    "page": "node tools/demo.mjs",
+    "deploy": "npm run page && wrangler deploy"
   },
   "dependencies": {
     "bidi-js": "1.1.0",

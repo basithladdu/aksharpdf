@@ -7,7 +7,7 @@ aksharpdf fixes this inside your existing jsPDF code. It shapes the text with
 [HarfBuzz](https://github.com/harfbuzz/harfbuzzjs) before drawing it. The text stays real text, so people can
 select, copy and search it. It covers all 22 scheduled Indian languages and about 30 others.
 
-**[Try it with your own words](https://basithladdu.github.io/aksharpdf/)**. The page makes one PDF with plain jsPDF and one with
+**[Try it with your own words](https://aksharpdf.basithladoo.workers.dev/)**. The page makes one PDF with plain jsPDF and one with
 aksharpdf, side by side, as you type.
 
 I made it because I was turning Telugu pages into images to get them into a PDF.
