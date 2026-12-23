@@ -1,0 +1,67 @@
+{
+  "name": "aksharpdf",
+  "version": "0.1.0",
+  "description": "Correct, selectable Indian and Asian language text for jsPDF, shaped with HarfBuzz",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=6 test/unit.test.mjs test/types.test.mjs test/render.test.mjs test/table.test.mjs test/extract.test.mjs test/browser.test.mjs test/languages.test.mjs test/breaks.test.mjs test/rtl.test.mjs",
+    "test:unit": "node --test test/unit.test.mjs",
+    "test:types": "node --test test/types.test.mjs",
+    "test:render": "node --test test/render.test.mjs",
+    "test:table": "node --test test/table.test.mjs",
+    "test:extract": "node --test test/extract.test.mjs",
+    "test:browser": "node --test test/browser.test.mjs",
+    "test:rtl": "node --test test/rtl.test.mjs",
+    "test:languages": "node --test test/languages.test.mjs test/breaks.test.mjs",
+    "size": "node tools/size.mjs",
+    "demo": "node tools/before-after.mjs"
+  },
+  "dependencies": {
+    "bidi-js": "1.1.0",
+    "harfbuzzjs": "1.6.4"
+  },
+  "peerDependencies": {
+    "jspdf": "^4.2.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "jspdf": "4.2.1",
+    "jspdf-autotable": "5.0.9",
+    "pdfjs-dist": "6.5.438",
+    "typescript": "5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/basithladdu/aksharpdf.git"
+  },
+  "keywords": [
+    "jspdf",
+    "pdf",
+    "harfbuzz",
+    "indic",
+    "hindi",
+    "telugu",
+    "tamil",
+    "bengali",
+    "urdu",
+    "text-shaping"
+  ]
+}

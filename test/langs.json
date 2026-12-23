@@ -1,0 +1,1008 @@
+[
+ {
+  "id": "mr",
+  "name": "Marathi",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "मराठी इंग्रजी फ्रेंच हिंदी संस्कृत उर्दू तामिळ भारत चीन",
+   "सर्व मानवी व्यक्ति जन्मतःच स्वतंत्र आहेत व त्यांना समान"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ne",
+  "name": "Nepali",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "नेपाली अङ्ग्रेजी फ्रान्सेली हिन्दी संस्कृत उर्दु तामिल भारत",
+   "सबै व्यक्ति हरू जन्मजात स्वतन्त्र हुन ती सबैको समान अधिकार र"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "kok",
+  "name": "Konkani",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "कोंकणी इंग्लीश फ्रेंच हिन्दी संस्कृत उर्दू तमिळ भारत चीन"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "mai",
+  "name": "Maithili",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "मैथिली अंगरेजी फ़्रेंच हिन्दी संस्कृत उर्दू तमिल भारत चीन",
+   "सभ मानव जन्मतः स्वतन्त्र अछि तथा गरिमा आʼ अधिकारमे समान अछि।"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "doi",
+  "name": "Dogri",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "डोगरी अंगरेजी फ्रेंच भारत चीन यूएस"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "brx",
+  "name": "Bodo",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "बर’ इंराजी फ्रेन्च हिन्दी संस्कृत ऊर्दु तामिल भारत चाइना"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "sa",
+  "name": "Sanskrit",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "संस्कृत भाषा आङ्ग्लभाषा फ़्रांसदेशीय भाषा: भारतः चीन:",
+   "सर्वे मानवाः स्वतन्त्राः समुत्पन्नाः वर्तन्ते अपि च, गौरवदृशा"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "hi",
+  "name": "Hindi",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "हिन्दी अंग्रेज़ी फ़्रेंच संस्कृत उर्दू तमिल भारत चीन",
+   "सभी मनुष्यों को गौरव और अधिकारों के मामले में जन्मजात"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "as",
+  "name": "Assamese",
+  "script": "Beng",
+  "font": "NotoSansBengali",
+  "rtl": false,
+  "lines": [
+   "অসমীয়া ইংৰাজী ফ্ৰেন্স হিন্দী সংস্কৃত উৰ্দু তামিল ভাৰত চীন"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "bn",
+  "name": "Bengali",
+  "script": "Beng",
+  "font": "NotoSansBengali",
+  "rtl": false,
+  "lines": [
+   "বাংলা ইংরেজি ফরাসি হিন্দি সংস্কৃত উর্দু তামিল ভারত চীন",
+   "সমস্ত মানুষ স্বাধীনভাবে সমান মর্যাদা এবং অধিকার নিয়ে"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "mni-Beng",
+  "name": "Manipuri (Bengali script)",
+  "script": "Beng",
+  "font": "NotoSansBengali",
+  "rtl": false,
+  "lines": [
+   "মৈতৈলোন্ ইংলিস ফ্রেঞ্চ হিন্দী ইন্দিয়া চিনা য়ুনাইটেদ ষ্টেটস"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "mni-Mtei",
+  "name": "Manipuri (Meetei Mayek)",
+  "script": "Mtei",
+  "font": "NotoSansMeeteiMayek",
+  "rtl": false,
+  "lines": [
+   "ꯃꯤꯑꯣꯏꯕ ꯑꯃꯦꯔꯤꯀꯥ ꯐ꯭ꯔꯦꯟ꯭ꯆ ꯂꯣꯟ ꯃꯨꯝꯕꯥꯏ ꯈꯥꯀꯤ ꯂꯩꯄꯥꯛ ꯃꯌꯣꯜꯂꯝꯂꯦꯟ ꯍꯤꯟꯗꯤ",
+   "ꯕꯦꯡꯒꯥꯂꯤ ꯂꯣꯟ ꯀꯦꯔꯂꯥ ꯏꯟꯗꯤꯌꯥ ꯏꯪꯂꯤꯁ ꯂꯣꯟ ꯗꯦꯜꯍꯤ ꯁꯪꯁ꯭ꯀ꯭꯭ꯔꯤꯠ ꯇꯥꯃꯤꯜ ꯅꯥꯗꯨ ꯃꯤꯇꯩ ꯂꯣꯟ"
+  ],
+  "source": [
+   "Wikidata",
+   "Wikidata"
+  ]
+ },
+ {
+  "id": "or",
+  "name": "Odia",
+  "script": "Orya",
+  "font": "NotoSansOriya",
+  "rtl": false,
+  "lines": [
+   "ଓଡ଼ିଆ ଇଂରାଜୀ ଫରାସୀ ହିନ୍ଦୀ ସଂସ୍କୃତ ଉର୍ଦ୍ଦୁ ତାମିଲ୍ ଭାରତ ଚୀନ୍‌"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "pa",
+  "name": "Punjabi",
+  "script": "Guru",
+  "font": "NotoSansGurmukhi",
+  "rtl": false,
+  "lines": [
+   "ਪੰਜਾਬੀ ਅੰਗਰੇਜ਼ੀ ਫਰਾਂਸੀਸੀ ਹਿੰਦੀ ਸੰਸਕ੍ਰਿਤ ਉਰਦੂ ਤਮਿਲ ਭਾਰਤ ਚੀਨ",
+   "ਸਾਰਾ ਮਨੁੱਖੀ ਪਰਿਵਾਰ ਆਪਣੀ ਮਹਿਮਾ, ਸ਼ਾਨ ਅਤੇ ਹੱਕਾਂ ਦੇ ਪੱਖੋਂ ਜਨਮ ਤੋਂ"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "gu",
+  "name": "Gujarati",
+  "script": "Gujr",
+  "font": "NotoSansGujarati",
+  "rtl": false,
+  "lines": [
+   "પ્રતિષ્ઠા અને અધિકારોની દૃષ્ટિએ સર્વ માનવો જન્મથી સ્વતંત્ર"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "te",
+  "name": "Telugu",
+  "script": "Telu",
+  "font": "NotoSansTelugu",
+  "rtl": false,
+  "lines": [
+   "ప్రతిపత్తిస్వత్వముల విషయమున మానవులెల్లరును జన్మతః"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ta",
+  "name": "Tamil",
+  "script": "Taml",
+  "font": "NotoSansTamil",
+  "rtl": false,
+  "lines": [
+   "மனிதப் பிறிவியினர் சகலரும் சுதந்திரமாகவே பிறக்கின்றனர்;"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "kn",
+  "name": "Kannada",
+  "script": "Knda",
+  "font": "NotoSansKannada",
+  "rtl": false,
+  "lines": [
+   "ಎಲ್ಲಾ ಮಾನವರೂ ಸ್ವತಂತ್ರರಾಗಿಯೇ ಜನಿಸಿದ್ದಾರೆ. ಹಾಗೂ ಘನತೆ ಮತ್ತು"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ml",
+  "name": "Malayalam",
+  "script": "Mlym",
+  "font": "NotoSansMalayalam",
+  "rtl": false,
+  "lines": [
+   "മനുഷ്യരെല്ലാവരും തുല്യാവകാശങ്ങളോടും അന്തസ്സോടും"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "sat",
+  "name": "Santali",
+  "script": "Olck",
+  "font": "NotoSansOlChiki",
+  "rtl": false,
+  "lines": [
+   "ᱥᱟᱱᱛᱟᱲᱤ ᱟᱝᱜᱽᱨᱮᱡᱤ ᱯᱷᱨᱮᱧᱪ ᱤᱱᱰᱤᱭᱟ ᱪᱤᱱ ᱭᱩᱱᱟᱭᱴᱮᱰ ᱮᱥᱴᱮᱴ"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "ks-Deva",
+  "name": "Kashmiri (Devanagari)",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "कॉशुर अंगरिज़ी फ्रांसीसी हिंदोस्तान चीन मूतहीद रियासत"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "sd-Deva",
+  "name": "Sindhi (Devanagari)",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "सिन्धी अंगरेज़ी फ्रेंच भारत चीन अमेरिका"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "bho",
+  "name": "Bhojpuri",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "भोजपुरी अंगरेजी भारत",
+   "सबहि लोकानि आजादे जम्मेला आओर ओखिनियो के बराबर सम्मान आओर"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "mag",
+  "name": "Magahi",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "सब लोग आजादे जन्म लेब हई तथा सब के बराबरे सम्मान और अधिकार"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "xnr",
+  "name": "Kangri",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "कांगड़ी अंग्रेज़ी फ़्रांसीसी हिन्दी संस्कृत उर्दू तमिल भारत"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "raj",
+  "name": "Rajasthani",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "राजस्थानी अंग्रेजी भारत"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "taj",
+  "name": "Tamang",
+  "script": "Deva",
+  "font": "NotoSansDevanagari",
+  "rtl": false,
+  "lines": [
+   "म्होक्कोन (गोदोप) नोन म्हीम केपान्हापा हेन्छे नुन हाङपाङवा"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "sa-Gran",
+  "name": "Sanskrit (Grantha)",
+  "script": "Gran",
+  "font": "NotoSansGrantha",
+  "rtl": false,
+  "lines": [
+   "𑌸𑌰𑍍𑌵𑍇 𑌮𑌾𑌨𑌵𑌾𑌃 𑌸𑍍𑌵𑌤𑌨𑍍𑌤𑍍𑌰𑌾𑌃 𑌸𑌮𑍁𑌤𑍍𑌪𑌨𑍍𑌨𑌾𑌃 𑌵𑌰𑍍𑌤𑌨𑍍𑌤𑍇 𑌅𑌪𑌿"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ccp",
+  "name": "Chakma",
+  "script": "Cakm",
+  "font": "NotoSansChakma",
+  "rtl": false,
+  "lines": [
+   "𑄌𑄋𑄴𑄟𑄳𑄦 𑄃𑄨𑄁𑄢𑄨𑄎𑄨 𑄜𑄧𑄢𑄥𑄨 𑄦𑄨𑄚𑄴𑄓𑄨 𑄥𑄧𑄁𑄥𑄴𑄇𑄳𑄢𑄨𑄖𑄴 𑄃𑄪𑄢𑄴𑄘𑄪 𑄖𑄟𑄨𑄣𑄴 𑄞𑄢𑄧𑄖𑄴",
+   "𑄝𑄬𑄇𑄴 𑄟𑄚𑄪𑄌𑄴 𑄚𑄨𑄢𑄨𑄞𑄨𑄣𑄨 𑄥𑄧𑄁 𑄃𑄨𑄌𑄴𑄎𑄮𑄖𑄴 𑄃𑄳𑄃 𑄃𑄇𑄴𑄇𑄥𑄁 𑄚𑄨𑄚𑄬𑄭 𑄎𑄧𑄚𑄴𑄟𑄚𑄴𑅁"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "si",
+  "name": "Sinhala",
+  "script": "Sinh",
+  "font": "NotoSansSinhala",
+  "rtl": false,
+  "lines": [
+   "සිංහල ඉංග්‍රීසි ප්‍රංශ හින්දි සංස්කෘත උර්දු දෙමළ ඉන්දියාව චීනය",
+   "සියලු මනුෂ්‍යයෝ නිදහස්ව උපත ලබා ඇත. ගරුත්වයෙන් හා"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "my",
+  "name": "Burmese",
+  "script": "Mymr",
+  "font": "NotoSansMyanmar",
+  "rtl": false,
+  "lines": [
+   "မြန်မာ အင်္ဂလိပ် ပြင်သစ် ဟိန္ဒီ သင်္သကရိုက် အူရ်ဒူ တမီးလ်",
+   "လူတိုင်းသည် တူညီ လွတ်လပ်သော ဂုဏ်သိက္ခာဖြင့် လည်းကောင်း၊"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "shn",
+  "name": "Shan",
+  "script": "Mymr",
+  "font": "NotoSansMyanmar",
+  "rtl": false,
+  "lines": [
+   "ၵူၼ်းၵူႊၵေႃႉၼႆႉ ပဵၼ်ဢၼ်ၵိူတ်ႇမႃးလူၺ်ႈၵုင်ႇမုၼ်ဢၼ်လွတ်ႈလႅဝ်းၽဵင်ႇပဵင်းၵၼ် လႄႈ သုၼ်ႇလႆႈဢၼ် လွတ်ႈလႅဝ်းၽဵင်ႇ ပဵင်းၵၼ်။ ၶဝ်ၼႆႉ"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "mnw",
+  "name": "Mon",
+  "script": "Mymr",
+  "font": "NotoSansMyanmar",
+  "rtl": false,
+  "lines": [
+   "မၞိဟ်ဂမၠိုၚ် အိုဿီုတအ်ဝွံ စနူသၠးတိတ် နူဂဝ်ဂၞဴ"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "km",
+  "name": "Khmer",
+  "script": "Khmr",
+  "font": "NotoSansKhmer",
+  "rtl": false,
+  "lines": [
+   "ខ្មែរ អង់គ្លេស បារាំង ហិណ្ឌី សំស្ក្រឹត អ៊ូរឌូ តាមីល ឥណ្ឌា ចិន",
+   "មនុស្សទាំងអស់ កើតមកមានសេរីភាព និងសមភាព"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "th",
+  "name": "Thai",
+  "script": "Thai",
+  "font": "NotoSansThai",
+  "rtl": false,
+  "lines": [
+   "ไทย อังกฤษ ฝรั่งเศส ฮินดี สันสกฤต อูรดู ทมิฬ อินเดีย จีน",
+   "มนุษย์ทั้งหลายเกิดมามีอิสระและเสมอภาคกันในเกียรติศักดิ์และสิทธิ ต่างมีเหตุผลและมโนธรรม และควรปฏิบัติต่อกันด้วยเจตนารมณ์แห่งภราดรภาพ"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "lo",
+  "name": "Lao",
+  "script": "Laoo",
+  "font": "NotoSansLao",
+  "rtl": false,
+  "lines": [
+   "ລາວ ອັງກິດ ຝຣັ່ງ ຮິນດິ ສັນສະກຣິດ ອູຣດູ ທາມິລ ອິນເດຍ ຈີນ",
+   "ມະນຸດເກີດມາມີສິດເສລີພາບ ແລະ ສະເໝີໜ້າກັນໃນທາງກຽດຕິສັກ ແລະ"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "bo",
+  "name": "Tibetan",
+  "script": "Tibt",
+  "font": "NotoSerifTibetan",
+  "rtl": false,
+  "lines": [
+   "བོད་སྐད་ དབྱིན་ཇིའི་སྐད། ཧིན་དི རྒྱ་གར་ རྒྱ་ནག ཨ་མེ་རི་ཀ།",
+   "འགྲོ་བ་མིའི་རིགས་རྒྱུད་ཡོངས་ལ་སྐྱེས་ཙམ་ཉིད་ནས་ཆེ་མཐོངས་དང༌།"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "dz",
+  "name": "Dzongkha",
+  "script": "Tibt",
+  "font": "NotoSerifTibetan",
+  "rtl": false,
+  "lines": [
+   "རྫོང་ཁ ཨིང་ལིཤ་ཁ ཕྲནཅ་ཁ ཧིན་དི་ཁ སཾསྐྲྀཏ་ཁ ཨུར་དུ་ཁ ཏ་མིལ་ཁ",
+   "འགྲོ་བ་མི་ཚུ་ག་ར་དལ་དབང་གི་ཐོག་ལས་སྐྱེས་ཏེ་ཡོདཔ་ལས་"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "jv-Java",
+  "name": "Javanese (Javanese script)",
+  "script": "Java",
+  "font": "NotoSansJavanese",
+  "rtl": false,
+  "lines": [
+   "꧋ꦱꦧꦼꦤ꧀ꦲꦸꦮꦺꦴꦁꦏꦭꦲꦶꦂꦫꦏꦺꦏꦤ꧀ꦛꦶꦩꦂꦢꦶꦏꦭꦤ꧀ꦢꦂꦧꦺꦩꦂꦠꦧꦠ꧀ꦭꦤ꧀ꦲꦏ꧀ꦲꦏ꧀ꦏꦁꦥꦝ꧉"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "kkh",
+  "name": "Khun (Tai Tham)",
+  "script": "Lana",
+  "font": "NotoSansTaiTham",
+  "rtl": false,
+  "lines": [
+   "ᨾᨶᩩᩔ᩼ᨴ᩠ᨦᩢᩉᩖᩣ᩠ᨿᨠᩮ᩠ᨯᩨᨾᩣᨾᩦᨻ᩠ᨦᩈᩁᩓᩢᨹ᩠ᨿ᩵ᨦᨻ᩠ᨿᨦᨠ᩠ᨶᩢ ᨶᩱᨠᩥᨲ᩠ᨲᩥᩈ᩠ᨠᩢ"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "blt",
+  "name": "Tai Dam",
+  "script": "Tavt",
+  "font": "NotoSansTaiViet",
+  "rtl": false,
+  "lines": [
+   "ꪹꪕꪸꪉ ꪀꪱ ꪋꪴ ꫛ ꪎꪲꪉ ꪮꪮꪀ ꪣꪱ ꪻꪠ ꪁꪷ ꪻꪬ ꪼꪒ ꪕꪳ ꪕꪱꪉ ꪀꪾꪚ ꪹꪋꪷꪉ ꪝꪸꪉ ꪕꪮꪥ"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "tl-Tglg",
+  "name": "Tagalog (Baybayin)",
+  "script": "Tglg",
+  "font": "NotoSansTagalog",
+  "rtl": false,
+  "lines": [
+   "ᜀᜅ ᜎᜑᜆ᜔ ᜅ ᜆᜂᜌ᜔ ᜁᜐᜒᜈᜒᜎᜅ ᜈ ᜋᜎᜌ ᜀᜆ᜔ ᜉᜈ᜔ᜆᜌ᜔ ᜉᜈ᜔ᜆᜌ᜔ ᜐ ᜃᜇᜅᜎᜈ᜔ ᜀᜆ᜔"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "am",
+  "name": "Amharic",
+  "script": "Ethi",
+  "font": "NotoSansEthiopic",
+  "rtl": false,
+  "lines": [
+   "አማርኛ እንግሊዝኛ ፈረንሳይኛ ሕንድኛ ሳንስክሪት ኡርዱኛ ታሚል ህንድ ቻይና ዩናይትድ ስቴትስ",
+   "የሰው፡ልጅ፡ሁሉ፡ሲወለድ፡ነጻና፡በክብርና፡በመብትም፡እኩልነት፡ያለው፡ነው።፡የተፈጥሮ፡ማስተዋልና፡ሕሊና፡ስላለው፡አንዱ፡ሌላውን፡በወንድማማችነት፡መንፈስ፡መመልከት፡ይገባዋል።"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ti",
+  "name": "Tigrinya",
+  "script": "Ethi",
+  "font": "NotoSansEthiopic",
+  "rtl": false,
+  "lines": [
+   "ትግርኛ እንግሊዝኛ ፈረንሳይኛ ሂንዲ ሳንስክሪት ኡርዱ ታሚል ህንዲ ቻይና ኣመሪካ",
+   "ብመንፅር ክብርን መሰልን ኩሎም ሰባት እንትውለዱ ነፃን ማዕሪን እዮም፡፡ ምስትውዓልን ሕልናን"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "hy",
+  "name": "Armenian",
+  "script": "Armn",
+  "font": "NotoSansArmenian",
+  "rtl": false,
+  "lines": [
+   "հայերեն անգլերեն ֆրանսերեն հինդի սանսկրիտ ուրդու թամիլերեն",
+   "Բոլոր մարդիկ ծնվում են ազատ ու հավասար իրենց"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ka",
+  "name": "Georgian",
+  "script": "Geor",
+  "font": "NotoSansGeorgian",
+  "rtl": false,
+  "lines": [
+   "ქართული ინგლისური ფრანგული ჰინდი სანსკრიტი ურდუ ტამილური",
+   "ყოველი ადამიანი იბადება თავისუფალი და თანასწორი თავისი"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "chr",
+  "name": "Cherokee",
+  "script": "Cher",
+  "font": "NotoSansCherokee",
+  "rtl": false,
+  "lines": [
+   "ᏣᎳᎩ ᎩᎵᏏ ᎦᎸᏥ ᎯᏂᏗ ᏍᏂᏍᎩᏗ ᎤᎵᏚ ᏔᎻᎵ ᎢᏅᏗᎾ ᏓᎶᏂᎨᏍᏛ ᏌᏊ ᎢᏳᎾᎵᏍᏔᏅ ᏍᎦᏚᎩ"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "zgh",
+  "name": "Tamazight",
+  "script": "Tfng",
+  "font": "NotoSansTifinagh",
+  "rtl": false,
+  "lines": [
+   "ⵜⴰⵎⴰⵣⵉⵖⵜ ⵜⴰⵏⴳⵍⵉⵣⵜ ⵜⴰⴼⵔⴰⵏⵙⵉⵙⵜ ⵜⴰⵀⵉⵏⴷⵉⵜ ⵜⵓⵔⴷⵓⵜ ⵜⴰⵜⴰⵎⵉⵍⵜ ⵍⵀⵉⵏⴷ",
+   "ⴰⵔ ⴷ ⵜⵜⵍⴰⵍⴰⵏ ⵎⵉⴷⴷⵏ ⴳⴰⵏ ⵉⵍⴻⵍⵍⵉⵜⵏ ⵎⴳⴰⴷⴷⴰⵏ ⵖ ⵡⴰⴷⴷⵓⵔ ⴷ"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "vai",
+  "name": "Vai",
+  "script": "Vaii",
+  "font": "NotoSansVai",
+  "rtl": false,
+  "lines": [
+   "ꕙꔤ ꕶꕱ ꗱꘋꔻ ꔦꔺ ꖺꖦ ꕚꕆꔷ ꔤꔺꕩ ꕦꔤꕯ",
+   "ꕉꕜꕮ ꔔꘋ ꖸ ꔰ ꗋꘋ ꕮꕨ ꔔꘋ ꖸ ꕎ ꕉꖸꕊ ꕴꖃ ꕃꔤꘂ"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ii",
+  "name": "Yi (Nuosu)",
+  "script": "Yiii",
+  "font": "NotoSansYi",
+  "rtl": false,
+  "lines": [
+   "ꆈꌠꉙ ꑱꇩꉙ ꃔꇩꉙ ꑴꄃꉙ ꑴꄗ ꍏꇩ ꂰꇩ",
+   "ꊿꂷꃅꄿꐨꐥ，ꌅꅍꀂꏽꐯꒈꃅꐥꌐ。ꊿꊇꉪꍆꌋꆀꁨꉌꑌꐥ，ꄷꀋꁨꂛꊨꅫꃀꃅꐥꄡꑟ。"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "iu",
+  "name": "Inuktitut",
+  "script": "Cans",
+  "font": "NotoSansCanadianAboriginal",
+  "rtl": false,
+  "lines": [
+   "ᐃᓅᔪᓕᒫᑦ ᐊᓂᖅᑎᕆᔪᓕᒫᑦ ᐃᓅᓚᐅᕐᒪᑕ ᐃᓱᒪᕐᓱᕐᖢᑎᒃ ᐊᒻᒪᓗ ᐊᔾᔨᐅᖃᑎᒌᒃᖢᑎᒃ ᓂᕐᓱᐊᖑᓂᒃᑯᑦ"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "mn-Mong",
+  "name": "Mongolian (vertical script)",
+  "script": "Mong",
+  "font": "NotoSansMongolian",
+  "rtl": false,
+  "lines": [
+   "ᠬᠦᠮᠦᠨ ᠪᠦᠷ ᠲᠥᠷᠥᠵᠦ ᠮᠡᠨᠳᠡᠯᠡᠬᠦ ᠡᠷᠬᠡ ᠴᠢᠯᠥᠭᠡ ᠲᠡᠢ᠂ ᠠᠳᠠᠯᠢᠬᠠᠨ ᠨᠡᠷ᠎ᠡ"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ur",
+  "name": "Urdu",
+  "script": "Arab",
+  "font": "NotoSansArabic",
+  "rtl": true,
+  "lines": [
+   "اردو انگریزی فرانسیسی ہندی سنسکرت تمل بھارت چین",
+   "تمام انسان آزاد اور حقوق و عزت کے اعتبار سے برابر پیدا ہوئے"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ur-naskh",
+  "name": "Urdu (Noto Naskh Arabic)",
+  "script": "Arab",
+  "font": "NotoNaskhArabic",
+  "rtl": true,
+  "lines": [
+   "اردو انگریزی فرانسیسی ہندی سنسکرت تمل بھارت چین",
+   "تمام انسان آزاد اور حقوق و عزت کے اعتبار سے برابر پیدا ہوئے"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ur-nastaliq",
+  "name": "Urdu (Nastaliq)",
+  "script": "Arab",
+  "font": "NotoNastaliqUrdu",
+  "rtl": true,
+  "lines": [
+   "اردو انگریزی فرانسیسی ہندی سنسکرت تمل بھارت چین",
+   "تمام انسان آزاد اور حقوق و عزت کے اعتبار سے برابر پیدا ہوئے"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "pnb-nastaliq",
+  "name": "Punjabi, Shahmukhi (Nastaliq)",
+  "script": "Arab",
+  "font": "NotoNastaliqUrdu",
+  "rtl": true,
+  "lines": [
+   "سارے انسان آزاد تے حقوق تے عزت دے لحاظ نال برابر پیدا ہوندے"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ks-nastaliq",
+  "name": "Kashmiri (Nastaliq)",
+  "script": "Arab",
+  "font": "NotoNastaliqUrdu",
+  "rtl": true,
+  "lines": [
+   "کٲشُر اَنگیٖزؠ فرانسیسی ہِندی سَنسکرٕت اُردوٗ تَمِل ہِندوستان"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "ks",
+  "name": "Kashmiri",
+  "script": "Arab",
+  "font": "NotoNaskhArabic",
+  "rtl": true,
+  "lines": [
+   "کٲشُر اَنگیٖزؠ فرانسیسی ہِندی سَنسکرٕت اُردوٗ تَمِل ہِندوستان"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "sd",
+  "name": "Sindhi",
+  "script": "Arab",
+  "font": "NotoNaskhArabic",
+  "rtl": true,
+  "lines": [
+   "سنڌي انگريزي فرانسيسي هندي سنسڪرت اردو تامل ڀارت چين"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "ar",
+  "name": "Arabic",
+  "script": "Arab",
+  "font": "NotoNaskhArabic",
+  "rtl": true,
+  "lines": [
+   "العربية الإنجليزية الفرنسية الهندية السنسكريتية الأوردية الهند",
+   "يولد جميع الناس أحرارًا متساوين في الكرامة والحقوق. وقد وهبوا"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "fa",
+  "name": "Persian",
+  "script": "Arab",
+  "font": "NotoNaskhArabic",
+  "rtl": true,
+  "lines": [
+   "فارسی انگلیسی فرانسوی هندی سانسکریت اردو تامیلی هند چین",
+   "تمام افراد بشر آزاد به دنیا می‌آیند و از لحاظ حیثیت و حقوق با"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ps",
+  "name": "Pashto",
+  "script": "Arab",
+  "font": "NotoNaskhArabic",
+  "rtl": true,
+  "lines": [
+   "پښتو انګليسي فرانسوي هندي سنسکریټ اردو تامل هند چین",
+   "د بشر ټول افراد ازاد نړۍ ته راځي او د حيثيت او د حقوقو له"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ckb",
+  "name": "Kurdish (Sorani)",
+  "script": "Arab",
+  "font": "NotoNaskhArabic",
+  "rtl": true,
+  "lines": [
+   "کوردیی ناوەندی ئینگلیزی فەرەنسی هیندی سانسکريت ئۆردوو تامیلی"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "ug",
+  "name": "Uyghur",
+  "script": "Arab",
+  "font": "NotoNaskhArabic",
+  "rtl": true,
+  "lines": [
+   "ئۇيغۇرچە ئىنگلىزچە فىرانسۇزچە ھىندىچە سانسكرىتچە ئوردۇچە جۇڭگو",
+   "ھەممە ئادەم زانىدىنلا ئەركىن،"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "skr",
+  "name": "Saraiki",
+  "script": "Arab",
+  "font": "NotoNaskhArabic",
+  "rtl": true,
+  "lines": [
+   "سارے انسان ازادا تے حقوق تے عزت دے اعتبار نال ہکو ڄئے پیدا"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ms-Arab",
+  "name": "Malay (Jawi)",
+  "script": "Arab",
+  "font": "NotoNaskhArabic",
+  "rtl": true,
+  "lines": [
+   "سموا مأنسي دلاهيركن بيبس دان سامرات دري سڬي كموليأن دان حق٢."
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "he",
+  "name": "Hebrew",
+  "script": "Hebr",
+  "font": "NotoSansHebrew",
+  "rtl": true,
+  "lines": [
+   "עברית אנגלית צרפתית הינדי סנסקריט אורדו טמילית הודו סין",
+   "כל בני אדם נולדו בני חורין ושווים בערכם"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "yi",
+  "name": "Yiddish",
+  "script": "Hebr",
+  "font": "NotoSansHebrew",
+  "rtl": true,
+  "lines": [
+   "ייִדיש ענגליש פֿראַנצויזיש הינדי סאַנסקריט אורדו טאַמיל אינדיע",
+   "יעדער מענטש װערט געבױרן פֿרײַ און גלײַך אין כּבֿוד און"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "nqo",
+  "name": "N'Ko",
+  "script": "Nkoo",
+  "font": "NotoSansNKo",
+  "rtl": true,
+  "lines": [
+   "ߒߞߏ ߊ߲߬ߜߑߟߋ߬ߞߊ߲ ߝߊ߬ߙߊ߲߬ߛߌ߬ߞߊ߲ ߍ߲ߘߎߞߊ߲ ߛߊߛߑߞߙߌߞߊ߲ ߎߙߘߎߞߊ߲ ߌߘߎ߬"
+  ],
+  "source": [
+   "CLDR"
+  ]
+ },
+ {
+  "id": "syr",
+  "name": "Syriac",
+  "script": "Syrc",
+  "font": "NotoSansSyriac",
+  "rtl": true,
+  "lines": [
+   "ܣܘܪܝܝܐ ܐܢܓܠܝܬ ܦܪܢܣܝܬ ܗܢܕܝܐ ܐܘܪܕܘܝܬ ܗܢܕܘ ܨܝܢ ܐܘܚܕ̈ܢܐ ܡܚܝܕ̈ܐ",
+   "ܟܠ ܒܪܢܫܐ ܒܪܝܠܗ ܚܐܪܐ ܘܒܪܒܪ ܓܘ ܐܝܩܪܐ ܘܙܕܩܐ. ܘܦܝܫܝܠܗ ܝܗܒܐ ܗܘܢܐ"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ },
+ {
+  "id": "dv",
+  "name": "Dhivehi",
+  "script": "Thaa",
+  "font": "NotoSansThaana",
+  "rtl": true,
+  "lines": [
+   "ހުރިހާ އިންސާނުންވެސް ދުނިޔެއަށް އުފަންވަނީ،"
+  ],
+  "source": [
+   "UDHR"
+  ]
+ },
+ {
+  "id": "ff-Adlm",
+  "name": "Fula (Adlam)",
+  "script": "Adlm",
+  "font": "NotoSansAdlam",
+  "rtl": true,
+  "lines": [
+   "𞤆𞤵𞤤𞤢𞤪 𞤉𞤲𞤺𞤭𞤤𞤫𞥅𞤪𞤫 𞤊𞤢𞤪𞤢𞤲𞤧𞤭𞥅𞤪𞤫 𞤖𞤭𞤲𞤣𞤭𞥅𞤪𞤫 𞤅𞤢𞤲𞤧𞤳𞤪𞤭𞤼𞤪𞤫 𞤓𞤪𞤣𞤵𞥅𞤪𞤫 𞤚𞤢𞤥𞤵𞤤𞤪𞤫",
+   "𞤋𞤲𞥆𞤢𞤥𞤢 𞤢𞥄𞤣𞤫𞥅𞤶𞤭 𞤬𞤮𞤬"
+  ],
+  "source": [
+   "CLDR",
+   "UDHR"
+  ]
+ }
+]
